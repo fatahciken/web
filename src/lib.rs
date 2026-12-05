@@ -284,13 +284,26 @@ pub async fn kv_remove(index: &str, member: &str) -> Result<(), String> {
     Ok(())
 }
 
+/// Prefix kunci penyimpanan untuk setiap indeks. Anggota indeks disimpan
+/// sebagai id mentah, sedangkan objeknya disimpan dengan prefix ini.
+fn key_prefix(index: &str) -> &'static str {
+    match index {
+        "idx:exams" => "e:",
+        "idx:questions" => "q:",
+        "idx:sessions" => "s:",
+        "idx:users" => "u:",
+        _ => "",
+    }
+}
+
 pub async fn kv_all(index: &str) -> Result<Vec<Value>, String> {
     let ids = kv_members(index).await?;
     if ids.is_empty() {
         return Ok(Vec::new());
     }
+    let prefix = key_prefix(index);
     let mut command = vec![Value::String("MGET".into())];
-    command.extend(ids.into_iter().map(Value::String));
+    command.extend(ids.into_iter().map(|id| Value::String(format!("{}{}", prefix, id))));
     let result = kv_send(Value::Array(command)).await?;
     Ok(result
         .as_array()

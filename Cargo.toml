@@ -59,6 +59,7 @@ path = "api/results.rs"
 name = "settings"
 path = "api/settings.rs"
 
+
 [profile.release]
 codegen-units = 1
 lto = "fat"
