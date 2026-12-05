@@ -1,0 +1,65 @@
+/* Palet dan skala. Alasan tiap keputusan ada di DESIGN.md. */
+:root {
+  color-scheme: light;
+
+  --paper: #f7f4ee;
+  --surface: #ffffff;
+  --surface-sunken: #efebe3;
+  --ink: #1b2430;
+  --muted: #4a5563;
+  --accent: #c2410c;
+  --accent-ink: #ffffff;
+  --accent-soft: #fbeee7;
+  --ok: #23683f;
+  --ok-soft: #e9f2ec;
+  --line: rgba(27, 36, 48, 0.18);
+  --line-strong: rgba(27, 36, 48, 0.42);
+  --focus: #c2410c;
+
+  --radius-control: 2px;
+  --radius-card: 4px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: clamp(1.375rem, 1.2rem + 0.8vw, 1.75rem);
+  --text-display: clamp(2rem, 1.5rem + 2.6vw, 3.25rem);
+
+  --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --font-number: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --shadow-lift: 0 18px 48px rgba(27, 36, 48, 0.18);
+  --header-h: 60px;
+  --nav-w: 232px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --paper: #121820;
+  --surface: #1b232d;
+  --surface-sunken: #232d39;
+  --ink: #f2ede4;
+  --muted: #aebac8;
+  --accent: #f08a5d;
+  --accent-ink: #121820;
+  --accent-soft: #33241d;
+  --ok: #7fd8a4;
+  --ok-soft: #1d3327;
+  --line: rgba(242, 237, 228, 0.2);
+  --line-strong: rgba(242, 237, 228, 0.46);
+  --focus: #f08a5d;
+  --shadow-lift: 0 18px 48px rgba(0, 0, 0, 0.45);
+}

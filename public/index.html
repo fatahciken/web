@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Ruang Ujian: aplikasi ujian online dengan pengawasan sesi dan pengelolaan materi oleh admin." />
+    <title>Ruang Ujian</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/css/tokens.css" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+    <script type="module" src="/js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#konten">Lewati ke konten</a>
+
+    <div id="app" class="app-shell">
+      <header class="app-header">
+        <div class="header-inner">
+          <a class="wordmark" href="#/masuk" aria-label="Ruang Ujian, ke halaman masuk">
+            <span class="wordmark-mark" aria-hidden="true">RU</span>
+            <span class="wordmark-name" id="brand-name">Ruang Ujian</span>
+          </a>
+          <div class="header-actions">
+            <span class="header-context" id="header-context">Mode peserta</span>
+            <button type="button" class="icon-button" id="theme-toggle" aria-label="Ganti tema terang atau gelap" aria-pressed="false">
+              <span aria-hidden="true">◐</span>
+              <span class="theme-label">Tema</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="app-body">
+        <nav class="app-nav" id="app-nav" aria-label="Navigasi utama" hidden>
+          <div class="nav-heading">Pengelolaan</div>
+          <a href="#/admin" data-nav="admin">Ringkasan</a>
+          <a href="#/admin/materi" data-nav="admin/materi">Materi soal</a>
+          <a href="#/admin/ujian" data-nav="admin/ujian">Ujian</a>
+          <a href="#/admin/peserta" data-nav="admin/peserta">Peserta</a>
+          <a href="#/admin/sesi" data-nav="admin/sesi">Sesi</a>
+          <a href="#/admin/hasil" data-nav="admin/hasil">Hasil</a>
+          <a href="#/admin/pengaturan" data-nav="admin/pengaturan">Pengaturan</a>
+          <div class="nav-foot">
+            <a href="#/masuk" data-nav="masuk">Keluar admin</a>
+          </div>
+        </nav>
+
+        <main class="app-main" id="konten" tabindex="-1">
+          <div class="page-head">
+            <h1 id="page-title">Ruang Ujian</h1>
+            <p id="page-subtitle" class="page-subtitle">Menyiapkan tampilan</p>
+          </div>
+          <div id="view" class="view" aria-live="polite">
+            <div class="state state-loading" role="status">Memuat data</div>
+          </div>
+        </main>
+      </div>
+
+      <footer class="app-footer">
+        <span>Ruang Ujian</span>
+        <span id="footer-note">Server menentukan waktu dan nilai akhir.</span>
+      </footer>
+    </div>
+
+    <div id="toast-area" class="toast-area" aria-live="polite" aria-atomic="true"></div>
+    <div id="modal-root"></div>
+  </body>
+</html>

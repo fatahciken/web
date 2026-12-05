@@ -1,0 +1,66 @@
+[package]
+name = "ruang-ujian"
+version = "1.0.0"
+edition = "2021"
+description = "Backend ujian serverless Rust untuk Vercel"
+
+[lib]
+name = "ruang_ujian"
+path = "src/lib.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+vercel_runtime = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+sha2 = "0.10"
+hmac = "0.12"
+base64 = "0.22"
+hex = "0.4"
+subtle = "2.6"
+rand = "0.8"
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", default-features = false, features = ["std", "clock"] }
+http = "1"
+hyper = "1"
+urlencoding = "2"
+http-body-util = "0.1"
+
+[[bin]]
+name = "health"
+path = "api/health.rs"
+
+[[bin]]
+name = "auth"
+path = "api/auth.rs"
+
+[[bin]]
+name = "exams"
+path = "api/exams.rs"
+
+[[bin]]
+name = "questions"
+path = "api/questions.rs"
+
+[[bin]]
+name = "users"
+path = "api/users.rs"
+
+[[bin]]
+name = "sessions"
+path = "api/sessions.rs"
+
+[[bin]]
+name = "results"
+path = "api/results.rs"
+
+[[bin]]
+name = "settings"
+path = "api/settings.rs"
+
+[profile.release]
+codegen-units = 1
+lto = "fat"
+opt-level = 3
+strip = true

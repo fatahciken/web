@@ -1,0 +1,71 @@
+PASS halaman masuk tampil :: Masuk ujian
+PASS pesan sambutan dari pengaturan :: Masukkan kode DASAR2026
+PASS masuk desktop tanpa overflow :: 1440 <= 1440
+PASS theme toggle ke gelap
+PASS tema gelap tetap merender :: Masuk ujian
+PASS halaman login admin :: Masuk penguji
+PASS dashboard admin terbuka :: Ringkasan
+PASS dashboard tanpa error state
+PASS data ujian nyata tampil di dashboard :: Ujian Dasar Pemrograman
+PASS admin/ujian tanpa error state
+PASS admin/ujian nav aktif
+PASS admin/ujian desktop tanpa overflow :: 1440 <= 1440
+PASS admin/materi tanpa error state
+PASS admin/materi nav aktif
+PASS admin/materi desktop tanpa overflow :: 1440 <= 1440
+PASS admin/peserta tanpa error state
+PASS admin/peserta nav aktif
+PASS admin/peserta desktop tanpa overflow :: 1440 <= 1440
+PASS admin/sesi tanpa error state
+PASS admin/sesi nav aktif
+PASS admin/sesi desktop tanpa overflow :: 1440 <= 1440
+PASS admin/hasil tanpa error state
+PASS admin/hasil nav aktif
+PASS admin/hasil desktop tanpa overflow :: 1440 <= 1440
+PASS admin/pengaturan tanpa error state
+PASS admin/pengaturan nav aktif
+PASS admin/pengaturan desktop tanpa overflow :: 1440 <= 1440
+PASS modal buat ujian terbuka :: Buat ujian
+PASS modal tertutup dengan Escape
+PASS ujian baru tersimpan :: Ujian Sementara QA
+PASS hapus ujian bekerja
+PASS jumlah soal sesuai data :: 5 soal pada
+PASS soal baru tersimpan :: 6 soal pada
+PASS ubah soal bekerja :: Soal verifikasi sudah diubah?
+PASS hapus soal bekerja
+PASS jumlah soal kembali semula :: 5 soal pada
+PASS peserta baru tersimpan :: 9999001
+PASS hapus peserta dipicu
+PASS import peserta bekerja :: Impor Satu
+PASS empty state sesi tampil :: Belum ada sesi untuk ujian ini
+PASS polling sesi lima detik tanpa error
+PASS empty state hasil tampil :: Belum ada hasil yang dikumpulkan
+PASS unduh CSV bekerja :: hasil-ujian.csv
+PASS simpan pengaturan bekerja :: Ruang Ujian QA
+PASS join peserta mengarah ke halaman ujian
+PASS modal petunjuk tampil :: Sebelum mengerjakan
+PASS grid lima soal tampil
+PASS jawaban tersimpan dan penanda berubah
+PASS navigasi soal maju mundur bekerja
+PASS modal konfirmasi submit :: Kumpulkan jawaban
+PASS halaman hasil terbuka :: Hasil ujian
+PASS hasil detail tampil :: Pembahasan
+PASS kembali ke masuk dari hasil :: Masuk ujian
+PASS tautan kelola materi menuju halaman nyata :: Materi soal
+PASS modal ubah ujian terbuka :: Ubah ujian
+PASS modal ubah tertutup dengan Escape
+PASS tutup ujian mengubah status :: Draft
+PASS buka ujian mengubah status :: Dibuka
+PASS hasil peserta tampil di admin :: Aisyah Rahma
+PASS modal penilaian esai terbuka :: Nilai esai Aisyah Rahma
+PASS tautan keluar admin menuju halaman masuk :: Masuk ujian
+PASS kembali ke dasbor admin :: Ringkasan
+PASS masuk 375px tanpa overflow :: 375 <= 375
+PASS dashboard terbuka di mobile :: Ringkasan
+PASS dashboard 375px tanpa overflow :: 375 <= 375
+PASS menu mobile terbuka
+PASS menu mobile tertutup
+PASS tabel ujian 375px tanpa overflow :: 375 <= 375
+PASS hasil 768px tanpa overflow :: 768 <= 768
+
+ERRORS:
