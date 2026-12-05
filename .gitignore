@@ -15,3 +15,5 @@ dev/data.json
 # OS / editor
 .DS_Store
 *.swp
+.vercel
+.env*
